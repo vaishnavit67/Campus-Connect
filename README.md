@@ -1,6 +1,5 @@
 # Campus Connect — Integrated Smart Campus & Navigation Ecosystem
 
-> **Course**: Mobile Application Development (23CSE465)  
 > **Tech Stack**: Flutter 3.x (Dart), Node.js (Express), MongoDB Atlas, Hive Local Storage, OpenStreetMap & Dijkstra Algorithm
 
 ---
