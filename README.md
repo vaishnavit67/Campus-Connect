@@ -1,12 +1,11 @@
-# 🎓 Campus Connect — Integrated Smart Campus & Navigation Ecosystem
+# Campus Connect — Integrated Smart Campus & Navigation Ecosystem
 
 > **Course**: Mobile Application Development (23CSE465)  
-> **Evaluation Window**: 13-10-2026 to 23-10-2026 | **Total Marks**: 25  
 > **Tech Stack**: Flutter 3.x (Dart), Node.js (Express), MongoDB Atlas, Hive Local Storage, OpenStreetMap & Dijkstra Algorithm
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 **Campus Connect** is an all-in-one mobile and web campus ecosystem engineered for university campuses (modeled on Amrita Vishwa Vidyapeetham, Coimbatore). It unifies:
 1. **Interactive Campus Navigation & Routing**: Accurate pedestrian road routing using custom topological graphs, Dijkstra shortest path algorithms, and OSRM integration over OpenStreetMap and CORS-safe ESRI satellite imagery.
@@ -18,7 +17,7 @@
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────┐
@@ -48,30 +47,30 @@
 
 ---
 
-## 🚀 Key Features by User Role
+## Key Features by User Role
 
-### 👨‍🎓 1. Student Experience
+### 1. Student Experience
 - **Authentication**: Secure domain validation restricted strictly to `@cb.students.amrita.edu` with 10-digit mobile number verification.
 - **Academic Timetable & Tasks**: Interactive calendar, class reminders, and task completion checklists.
 - **Club Applications**: Browse clubs, submit join requests to faculty coordinators, and receive celebration dialogs with confetti upon acceptance.
 - **Event Booking**: One-tap event registration with instant seat reservation, cancellation options, and notification reminders.
 - **Lost & Found**: Report lost possessions or browse found items with one-tap clipboard copy of the owner's contact number.
 
-### 👩‍🏫 2. Faculty / Teacher Lead Experience
+### 2. Faculty / Teacher Lead Experience
 - **Department Partitioning**: Verified login requiring `@cb.amrita.edu` faculty domain.
 - **Moderation Dashboard**: Live counters for total active clubs, hosted events, and pending student claim requests.
 - **Club Management**: Review pending student join requests with one-tap "Approve" or "Decline", auto-dispatching notices to students.
 - **Event Publishing**: Create and announce campus workshops and seminars with custom banners and venue assignments.
 - **Security Claim Review**: Review proof-of-ownership verification claims and release resolved items to students.
 
-### 🚶 3. Visitor / Guest Experience
+### 3. Visitor / Guest Experience
 - **Open Campus Access**: Consumer login with standard email providers (`@gmail.com`).
 - **Campus Navigation**: Guided routing from Main Gate to public landmarks, auditoriums, guest parking, and administration reception.
 - **Public Events**: Browse cultural fests, open seminars, and guest attractions with safety guidelines.
 
 ---
 
-## 📦 Build Artifacts (Section F: APK & AAB)
+## Build Artifacts (Section F: APK & AAB)
 
 Both release artifacts have been successfully built, signed, and verified in the repository:
 
@@ -104,7 +103,7 @@ Both release artifacts have been successfully built, signed, and verified in the
 
 ---
 
-## 🧪 Testing & Quality Assurance (Section G)
+## Testing & Quality Assurance (Section G)
 
 Comprehensive automated and manual testing is documented in **[`TESTING.md`](TESTING.md)**:
 
@@ -129,7 +128,7 @@ node tests/lostFound.test.js
 
 ---
 
-## 📂 Folder Structure
+## Folder Structure
 
 ```text
 Campus Connect - MAD/
@@ -166,7 +165,7 @@ Campus Connect - MAD/
 
 ---
 
-## 🛠️ Getting Started & Installation
+## Getting Started & Installation
 
 ### Prerequisites
 * Flutter SDK (v3.24.0 or higher)
@@ -195,13 +194,3 @@ flutter run -d chrome
 ```
 
 ---
-
-## 👥 Team & Module Distribution (Section H2 / J1)
-
-| Module / Component | Lead Contributor | Key Screens & Responsibilities |
-|---|---|---|
-| **Authentication & Database Security** | Team Member 1 | Partitioned auth screens, domain validators, JWT middleware, MongoDB collections. |
-| **Navigation & Topological Algorithms** | Team Member 2 | Dijkstra shortest path, OpenStreetMap polylines, pedestrian turn maneuvers. |
-| **Clubs Hub & Faculty Moderation** | Team Member 3 | Club discovery, student applications, teacher review, confetti celebration. |
-| **Events & Notifications System** | Team Member 4 | Event registration, capacity tracking, QR scanning, recipient-isolated in-app inbox. |
-| **Lost & Found & Build Pipeline** | Team Member 5 | Item listing, ownership verification claims, release APK & signed AAB pipeline. |
